@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #252b36;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    padding: 22px 6%;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+header p {
+    color: #d4dce8;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+h1 {
+    color: #172b4d;
+    font-size: 27px;
+}
+
+.subtitle {
+    color: #7b8492;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e5e8ed;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.card p {
+    color: #737d8b;
+    font-size: 13px;
+}
+
+.card h2 {
+    font-size: 29px;
+    margin-top: 10px;
+    color: #172b4d;
+}
+
+.card:nth-child(2) h2 {
+    color: #bd8425;
+}
+
+.card:nth-child(3) h2 {
+    color: #c34242;
+}
+
+.alerts-section {
+    background: white;
+    border: 1px solid #e5e8ed;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.alerts-section h2 {
+    font-size: 18px;
+    color: #172b4d;
+    margin-bottom: 18px;
+}
+
+.alert-card {
+    border: 1px solid #e5e8ed;
+    border-left: 4px solid #bd8425;
+    border-radius: 9px;
+    padding: 17px;
+    margin-bottom: 14px;
+}
+
+.alert-card.high {
+    border-left-color: #c34242;
+}
+
+.alert-card.medium {
+    border-left-color: #bd8425;
+}
+
+.alert-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.alert-domain {
+    font-size: 15px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.alert-score {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.alert-level {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.alert-level.medium {
+    background: #fff4df;
+    color: #9b6817;
+}
+
+.alert-level.high {
+    background: #fde8e8;
+    color: #b83232;
+}
+
+.alert-details {
+    font-size: 12px;
+    color: #737d8b;
+    margin-top: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.empty-message {
+    text-align: center;
+    color: #818a96;
+    padding: 35px 10px;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+}

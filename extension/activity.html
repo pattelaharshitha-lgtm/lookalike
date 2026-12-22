@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE - Activity</title>
+    <link rel="stylesheet" href="activity.css">
+</head>
+<body>
+
+    <header>
+        <h2>LOOKALIKE</h2>
+        <p>Browser Protection Dashboard</p>
+    </header>
+
+    <main>
+        <h1>Browsing Activity</h1>
+        <p class="subtitle">Review websites scanned by LOOKALIKE.</p>
+
+        <section class="summary">
+            <div class="card">
+                <p>Total Scans</p>
+                <h2 id="totalScans">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Low Risk</p>
+                <h2 id="lowCount">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Medium Risk</p>
+                <h2 id="mediumCount">0</h2>
+            </div>
+
+            <div class="card">
+                <p>High Risk</p>
+                <h2 id="highCount">0</h2>
+            </div>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search websites...">
+
+            <select id="riskFilter">
+                <option value="All">All Risk Levels</option>
+                <option value="Low">Low Risk</option>
+                <option value="Medium">Medium Risk</option>
+                <option value="High">High Risk</option>
+            </select>
+
+            <button id="clearHistory">Clear History</button>
+        </section>
+
+        <section id="activityContainer"></section>
+    </main>
+
+    <script src="activity.js"></script>
+</body>
+</html>

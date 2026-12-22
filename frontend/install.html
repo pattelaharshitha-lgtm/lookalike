@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE - Install the extension</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="panel" style="max-width:560px;margin:40px auto">
+        <h1>Install the browser extension</h1>
+        <p><a class="btn" id="download" href="/extension.zip">Download extension</a></p>
+        <ol>
+            <li>Extract the downloaded zip file.</li>
+            <li>Open <code>edge://extensions</code> or <code>chrome://extensions</code>.</li>
+            <li>Turn on Developer mode, choose Load unpacked and select the extracted folder.</li>
+            <li>Click the LOOKALIKE icon, enter <code id="server"></code> as the server, and log in.</li>
+        </ol>
+        <p>While you are logged in, the addresses of pages you visit (without query strings) are sent to this server and saved in your history.</p>
+        <p><a href="index.html">Back to the website</a></p>
+    </main>
+    <script>
+        const server = location.port === "5500" ? "http://127.0.0.1:8000" : location.origin;
+        document.getElementById("server").textContent = server;
+        document.getElementById("download").href = server + "/extension.zip";
+    </script>
+</body>
+</html>

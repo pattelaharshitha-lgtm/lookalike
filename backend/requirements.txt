@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pymysql
+dnspython
+python-dotenv
+pytest
+httpx

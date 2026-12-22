@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE - Log in</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth { max-width: 380px; margin: 60px auto; }
+        .auth label { display: block; margin: 14px 0 4px; }
+        .auth input { width: 100%; box-sizing: border-box; padding: 10px; }
+        .auth .btn { margin: 16px 8px 0 0; }
+    </style>
+</head>
+<body>
+    <main class="panel auth">
+        <h1>LOOKALIKE</h1>
+        <form id="authForm">
+            <label for="username">Username</label>
+            <input id="username" autocomplete="username" required minlength="3" maxlength="30" pattern="[A-Za-z0-9_]+">
+            <label for="password">Password (8 characters or more)</label>
+            <input id="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128">
+            <button class="btn" value="login">Log in</button>
+            <button class="btn" value="register">Create account</button>
+        </form>
+        <p id="message" role="status"></p>
+        <p><a href="install.html">Install the browser extension</a></p>
+    </main>
+    <script>
+        const form = document.getElementById("authForm");
+        const message = document.getElementById("message");
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const action = e.submitter ? e.submitter.value : "login";
+            message.textContent = "Please wait...";
+            try {
+                const res = await fetch((location.port === "5500" ? "http://127.0.0.1:8000" : location.origin) + "/auth/" + action, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ username: form.username.value, password: form.password.value })
+                });
+                const data = await res.json();
+                if (!res.ok) { message.textContent = data.detail; return; }
+                if (action === "register") { message.textContent = data.message; return; }
+                sessionStorage.setItem("lookalike_token", data.token);
+                location.replace("index.html");
+            } catch {
+                message.textContent = "Could not connect to the backend.";
+            }
+        });
+    </script>
+</body>
+</html>

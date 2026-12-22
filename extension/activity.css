@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #252b36;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    padding: 22px 5%;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+header p {
+    color: #d4dce8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+main h1 {
+    font-size: 27px;
+    color: #172b4d;
+}
+
+.subtitle {
+    color: #7b8492;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e5e8ed;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.card p {
+    color: #7b8492;
+    font-size: 13px;
+}
+
+.card h2 {
+    font-size: 29px;
+    margin-top: 12px;
+    color: #172b4d;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.controls input,
+.controls select {
+    padding: 12px;
+    border: 1px solid #dfe3e9;
+    border-radius: 8px;
+    background: white;
+    font-size: 13px;
+}
+
+.controls input {
+    flex: 1;
+}
+
+.controls button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #b83232;
+    color: white;
+    cursor: pointer;
+}
+
+.activity-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.activity-table th,
+.activity-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f3;
+    font-size: 13px;
+}
+
+.activity-table th {
+    background: #eef1f5;
+    color: #526071;
+}
+
+.risk-label {
+    font-weight: bold;
+}
+
+.low {
+    color: #278451;
+}
+
+.medium {
+    color: #bd8425;
+}
+
+.high {
+    color: #c34242;
+}
+
+.empty-message {
+    padding: 35px;
+    text-align: center;
+    color: #818a96;
+    background: white;
+    border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+}

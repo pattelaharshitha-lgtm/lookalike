@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE - Security Alerts</title>
+    <link rel="stylesheet" href="alerts.css">
+</head>
+<body>
+
+    <header>
+        <h2>LOOKALIKE</h2>
+        <p>Browser Protection Dashboard</p>
+    </header>
+
+    <main>
+        <h1>Security Alerts</h1>
+        <p class="subtitle">
+            Review suspicious websites detected while browsing.
+        </p>
+
+        <section class="summary">
+            <div class="card">
+                <p>Total Alerts</p>
+                <h2 id="totalAlerts">0</h2>
+            </div>
+
+            <div class="card">
+                <p>Medium Risk</p>
+                <h2 id="mediumAlerts">0</h2>
+            </div>
+
+            <div class="card">
+                <p>High Risk</p>
+                <h2 id="highAlerts">0</h2>
+            </div>
+        </section>
+
+        <section class="alerts-section">
+            <h2>Detected Threats</h2>
+            <div id="alertsContainer">
+                <p>Loading security alerts...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="alerts.js"></script>
+
+</body>
+</html>

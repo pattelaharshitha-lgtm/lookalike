@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE — Security Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+    <div id="splash" class="splash" title="Click to enter">
+        <div class="splash-box">
+            <div class="splash-title">LOOKALIKE</div>
+            <div class="splash-sub">Smart Domain &amp; URL Threat Detection</div>
+        </div>
+    </div>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <a href="index.html" class="brand">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <line x1="12" y1="3" x2="12" y2="6"/>
+                    <line x1="12" y1="18" x2="12" y2="21"/>
+                    <line x1="3" y1="12" x2="6" y2="12"/>
+                    <line x1="18" y1="12" x2="21" y2="12"/>
+                </svg>
+                <span class="brand-name">LOOKALIKE</span>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item active">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="8" rx="1"/>
+                    <rect x="14" y="3" width="7" height="5" rx="1"/>
+                    <rect x="14" y="12" width="7" height="9" rx="1"/>
+                    <rect x="3" y="15" width="7" height="6" rx="1"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="domain.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <span>Domain Search</span>
+            </a>
+            <a href="url-scan.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span>URL Scanner</span>
+            </a>
+            <a href="#analytics" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10"/>
+                    <line x1="12" y1="20" x2="12" y2="4"/>
+                    <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+                <span>Risk Analytics</span>
+            </a>
+            <a href="#activity" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                </svg>
+                <span>Activity Log</span>
+            </a>
+            <a href="#activity" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                </svg>
+                <span>Security Alerts</span>
+            </a>
+            <a href="report.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                    <line x1="4" y1="22" x2="4" y2="15"/>
+                </svg>
+                <span>Report Suspicious URL</span>
+            </a>
+            <a href="#extension" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>Browser Protection</span>
+            </a>
+            <a href="#settings" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                </svg>
+                <span>Settings</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-foot">
+            <span class="dot-on" id="protDot"></span>
+            <div>
+                <div class="foot-label">Public Mode</div>
+                <div class="foot-sub" id="protLabel">Manage in extension</div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="main-col">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+                <h1 class="topbar-title">LOOKALIKE <span>•</span> <small>Security Dashboard</small></h1>
+            </div>
+
+            <div class="topbar-right">
+                <form class="search-box" id="topSearchForm" action="url-scan.html" method="get">
+                    <input type="text" id="topSearchInput" name="url" placeholder="Search URL to scan...">
+                </form>
+                <span class="api-tag" id="apiStatus">FastAPI: 127.0.0.1:8000</span>
+            </div>
+        </header>
+
+        <main class="dash-main">
+            <p class="note-bar">
+                Scan history and risk statistics are loaded from the LOOKALIKE backend database.
+            </p>
+
+            <!-- 4 Summary Stat Cards -->
+            <section class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>URLs Scanned</span>
+                        <span class="mini-line" aria-hidden="true"></span>
+                    </div>
+                    <div class="stat-num" id="statScanned">0</div>
+                    <div class="stat-hint blue-text">Saved in database</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>High Risk Flags</span>
+                    </div>
+                    <div class="stat-num" id="statHigh">0</div>
+                    <div class="stat-hint"><span class="chip chip-red">High Risk</span></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Medium Risk Flags</span>
+                        <span class="mini-bars" aria-hidden="true"></span>
+                    </div>
+                    <div class="stat-num" id="statMed">0</div>
+                    <div class="stat-hint blue-text">Indicators found</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Low Risk / Safe</span>
+                    </div>
+                    <div class="stat-num" id="statLow">0</div>
+                    <div class="stat-hint"><span class="chip chip-blue">Low Risk</span></div>
+                </div>
+            </section>
+
+            <!-- Risk Statuses + Analytics Graph -->
+            <section class="mid-grid" id="analytics">
+                <div class="box-card">
+                    <h2>Website Risk Statuses</h2>
+                    <p class="box-sub">Breakdown of saved URL scans <span id="dashboardDataStatus"></span></p>
+
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span><i class="dot c-blue"></i> Low Risk / Safe</span>
+                            <strong id="pctLow">0%</strong>
+                        </div>
+                        <div class="track"><div class="fill c-blue" id="barLow" style="width: 0%;"></div></div>
+                    </div>
+
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span><i class="dot c-amber"></i> Medium / Suspicious</span>
+                            <strong id="pctMed">0%</strong>
+                        </div>
+                        <div class="track"><div class="fill c-amber" id="barMed" style="width: 0%;"></div></div>
+                    </div>
+
+                    <div class="bar-row">
+                        <div class="bar-meta">
+                            <span><i class="dot c-red"></i> High Risk Lookalikes</span>
+                            <strong id="pctHigh">0%</strong>
+                        </div>
+                        <div class="track"><div class="fill c-red" id="barHigh" style="width: 0%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="box-card">
+                    <h2>Threat &amp; Scan Analytics</h2>
+                    <p class="box-sub">Recent risk scores in this session</p>
+                    <div class="chart-wrap">
+                        <svg id="scanChart" viewBox="0 0 420 150" role="img" aria-label="Session risk score chart">
+                            <line x1="20" y1="125" x2="400" y2="125" stroke="#E2E8F0" stroke-width="1"/>
+                            <line x1="20" y1="75" x2="400" y2="75" stroke="#F1F5F9" stroke-width="1"/>
+                            <line x1="20" y1="25" x2="400" y2="25" stroke="#F1F5F9" stroke-width="1"/>
+                            <polyline id="chartLine" fill="none" stroke="#0EA5E9" stroke-width="2.5" points=""/>
+                            <g id="chartDots"></g>
+                        </svg>
+                        <div class="chart-empty" id="chartEmpty">Scan a URL on URL Scanner to plot live risk scores here.</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Browsing Activity & Alerts Table -->
+            <section class="box-card" id="activity">
+                <div class="table-top">
+                    <div>
+                        <h2>Browsing Activity &amp; Security Alerts</h2>
+                        <p class="box-sub">Live scans from this session + layout preview entries</p>
+                    </div>
+                    <div class="filter-tabs" id="filterTabs">
+                        <button type="button" class="tab-btn active" data-filter="all">All Activity</button>
+                        <button type="button" class="tab-btn" data-filter="high">High Risk</button>
+                        <button type="button" class="tab-btn" data-filter="medium">Medium</button>
+                        <button type="button" class="tab-btn" data-filter="low">Low Risk</button>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="act-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Target URL / Host</th>
+                                <th>Risk Level</th>
+                                <th>Score</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="activityBody"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Extension & Settings Strip -->
+            <section class="mid-grid" id="extension">
+                <div class="box-card" id="settings">
+                    <h2>Protection &amp; Settings</h2>
+                    <p class="box-sub">Automatic URL monitoring is controlled from the LOOKALIKE browser extension popup after installing the extension.</p>
+                    <div class="api-line">
+                        <span>Backend URL:</span>
+                        <code id="apiUrlText">http://127.0.0.1:8000</code>
+                    </div>
+                </div>
+
+                <div class="box-card">
+                    <h2>Quick Tools</h2>
+                    <p class="box-sub">Jump directly to active tools or report a suspicious link.</p>
+                    <div class="quick-links">
+                        <a href="url-scan.html" class="dash-btn dash-btn-blue">URL Scanner</a>
+                        <a href="domain.html" class="dash-btn dash-btn-light">Domain Search</a>
+                        <a href="report.html" class="dash-btn dash-btn-light">Report URL</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

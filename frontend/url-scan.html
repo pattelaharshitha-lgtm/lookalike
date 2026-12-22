@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Scanner — LOOKALIKE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <a href="index.html" class="brand">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <line x1="12" y1="3" x2="12" y2="6"/>
+                    <line x1="12" y1="18" x2="12" y2="21"/>
+                    <line x1="3" y1="12" x2="6" y2="12"/>
+                    <line x1="18" y1="12" x2="21" y2="12"/>
+                </svg>
+                <span class="brand-name">LOOKALIKE</span>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="8" rx="1"/>
+                    <rect x="14" y="3" width="7" height="5" rx="1"/>
+                    <rect x="14" y="12" width="7" height="9" rx="1"/>
+                    <rect x="3" y="15" width="7" height="6" rx="1"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="domain.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="7"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <span>Domain Search</span>
+            </a>
+            <a href="url-scan.html" class="nav-item active">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+                </svg>
+                <span>URL Scanner</span>
+            </a>
+            <a href="index.html#analytics" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10"/>
+                    <line x1="12" y1="20" x2="12" y2="4"/>
+                    <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+                <span>Risk Analytics</span>
+            </a>
+            <a href="index.html#activity" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                </svg>
+                <span>Activity Log</span>
+            </a>
+            <a href="index.html#activity" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                    <line x1="12" y1="9" x2="12" y2="13"/>
+                    <line x1="12" y1="17" x2="12.01" y2="17"/>
+                </svg>
+                <span>Security Alerts</span>
+            </a>
+            <a href="report.html" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                    <line x1="4" y1="22" x2="4" y2="15"/>
+                </svg>
+                <span>Report Suspicious URL</span>
+            </a>
+            <a href="index.html#extension" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>Browser Protection</span>
+            </a>
+            <a href="index.html#settings" class="nav-item">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                </svg>
+                <span>Settings</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-foot">
+            <span class="dot-on" id="protDot"></span>
+            <div>
+                <div class="foot-label">Public Mode</div>
+                <div class="foot-sub" id="protLabel">Manage in extension</div>
+            </div>
+        </div>
+    </aside>
+
+    <div class="main-col">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+                <h1 class="topbar-title">LOOKALIKE <span>•</span> <small>URL Scanner</small></h1>
+            </div>
+
+            <div class="topbar-right">
+                <span class="api-tag" id="apiStatus">FastAPI: 127.0.0.1:8000</span>
+            </div>
+        </header>
+
+        <main class="dash-main">
+            <div class="panel">
+                <h2>URL Threat Scanner</h2>
+                <p class="panel-subtitle">Enter a full URL to inspect its hostname, risk score, and suspicious indicators.</p>
+
+                <form id="urlScanForm" class="input-row">
+                    <input type="text" id="urlInput" placeholder="https://example.com/login" required>
+                    <button type="submit" id="scanBtn" class="btn">Scan URL</button>
+                </form>
+
+                <div id="scanStatus" class="status-msg hidden"></div>
+            </div>
+
+            <div id="resultPanel" class="panel hidden">
+                <div class="result-header">
+                    <div>
+                        <p class="meta-item"><strong>Submitted URL:</strong> <span id="resUrl"></span></p>
+                        <p class="meta-item"><strong>Hostname:</strong> <span id="resHostname"></span></p>
+                        <p class="meta-item"><strong>Scan Status:</strong> <span id="resStatus"></span></p>
+                    </div>
+                    <div class="score-box">
+                        <span class="score-number"><span id="resScore">0</span> / 100</span>
+                        <span id="resBadge" class="risk-badge risk-low">Low</span>
+                    </div>
+                </div>
+
+                <div class="result-grid">
+                    <div class="result-list-box">
+                        <h3>Detected Indicators</h3>
+                        <ul id="resIndicators"></ul>
+                    </div>
+                    <div class="result-list-box">
+                        <h3>Reasons</h3>
+                        <ul id="resReasons"></ul>
+                    </div>
+                </div>
+
+                <div id="resDisclaimer" class="disclaimer-box"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

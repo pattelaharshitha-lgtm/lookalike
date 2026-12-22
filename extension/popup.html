@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOKALIKE Protection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">
+                <span class="logo-icon">L</span>
+                <div>
+                    <h2>LOOKALIKE</h2>
+                    <p>Browser Protection</p>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                id="protectionToggle"
+                class="protection-on"
+                aria-label="Toggle browser protection"
+            >
+                Turn OFF
+            </button>
+        </header>
+
+        <p id="backendStatus" class="empty-message" hidden>
+            Backend unreachable. Pages are not being scanned.
+        </p>
+
+        <form id="loginForm" hidden>
+            <p>Log in to start protection.</p>
+            <input id="server" type="url" value="http://127.0.0.1:8000" aria-label="Server address" required>
+            <input id="username" placeholder="Username" aria-label="Username" required>
+            <input id="password" type="password" placeholder="Password" aria-label="Password" required>
+            <button type="submit">Log in</button>
+            <p id="loginMessage" role="status"></p>
+        </form>
+        <button type="button" id="logout" hidden>Log out</button>
+
+        <section class="summary">
+            <p>Total Websites Scanned</p>
+            <h1 id="totalScanned">0</h1>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h2 id="lowRisk">0</h2>
+                <p>Low Risk</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="mediumRisk">0</h2>
+                <p>Medium Risk</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="highRisk">0</h2>
+                <p>High Risk</p>
+            </div>
+
+        </section>
+
+        <section class="activity">
+            <h3>Recent Browsing Activity</h3>
+
+            <div id="activityList">
+                <p class="empty-message">Loading activity...</p>
+            </div>
+        </section>
+
+        <button type="button" id="viewActivity">
+            View Full Activity
+        </button>
+        <button type="button" id="viewAlerts">
+           View Security Alerts
+        </button>
+        <footer>
+            <p>Protected by LOOKALIKE</p>
+        </footer>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
